@@ -1,0 +1,14 @@
+{
+  "exit_d": {
+    "theta": 0.75,
+    "tau_min_sec": 8.0
+  },
+  "luld": {
+    "ref_window_sec": 300.0,
+    "proximity_pct_threshold": 2.0,
+    "warmup_sec": 60.0
+  },
+  "gap_gate": {
+    "threshold": 0.30
+  }
+}

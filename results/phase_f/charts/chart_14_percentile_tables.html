@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Phase F — Percentile Tables</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 900px; margin: 40px auto; padding: 20px; }
+  table { border-collapse: collapse; margin: 10px 0 20px 0; font-size: 13px; }
+  th, td { border: 1px solid #ccc; padding: 4px 10px; text-align: right; }
+  th { background: #f0f0f0; text-align: center; }
+  td:first-child, th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+<h1>Phase F — Raw Percentile Tables</h1>
+<h2>Step 3A — MAE Percentiles by Exit Type</h2><table><tr><th>Exit Type</th><th>n</th><th>p10</th><th>p25</th><th>p50</th><th>p75</th><th>p90</th></tr><tr><td>EXIT_1</td><td>5712</td><td>-1.3925</td><td>-1.0563</td><td>-0.8928</td><td>-0.807</td><td>-0.7707</td></tr><tr><td>EXIT_2</td><td>4554</td><td>-0.5602</td><td>-0.4027</td><td>-0.113</td><td>0.0</td><td>0.0</td></tr><tr><td>EXIT_3</td><td>5056</td><td>-0.598</td><td>-0.4158</td><td>-0.1255</td><td>0.0</td><td>0.0</td></tr><tr><td>EXIT_4</td><td>235</td><td>-0.6448</td><td>-0.4687</td><td>-0.0146</td><td>0.0</td><td>0.0</td></tr></table><h2>Step 3A — MFE Percentiles by Exit Type</h2><table><tr><th>Exit Type</th><th>n</th><th>p10</th><th>p25</th><th>p50</th><th>p75</th><th>p90</th></tr><tr><td>EXIT_1</td><td>5712</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.4117</td><td>0.9595</td></tr><tr><td>EXIT_2</td><td>4554</td><td>0.0</td><td>0.3305</td><td>0.8546</td><td>1.7615</td><td>3.1463</td></tr><tr><td>EXIT_3</td><td>5056</td><td>0.0</td><td>0.3364</td><td>0.886</td><td>1.8734</td><td>3.4811</td></tr><tr><td>EXIT_4</td><td>235</td><td>0.112</td><td>0.4547</td><td>1.5695</td><td>2.9476</td><td>5.9708</td></tr></table><h2>Step 3C — EXIT_1 Loss Deep Dive</h2><h3>PnL Percentiles (n=5047)</h3><table><tr><th>p10</th><th>p25</th><th>p50</th><th>p75</th><th>p90</th><th>p95</th></tr><tr><td>-1.83</td><td>-1.3</td><td>-0.93</td><td>-0.66</td><td>-0.42</td><td>-0.26</td></tr></table><h3>MAE Percentiles (n=5047)</h3><table><tr><th>p10</th><th>p25</th><th>p50</th><th>p75</th><th>p90</th><th>p95</th></tr><tr><td>-1.3156</td><td>-1.0281</td><td>-0.8824</td><td>-0.8032</td><td>-0.7692</td><td>-0.7595</td></tr></table><h3>MFE Percentiles (n=5047)</h3><table><tr><th>p10</th><th>p25</th><th>p50</th><th>p75</th><th>p90</th><th>p95</th></tr><tr><td>0.0</td><td>0.0</td><td>0.0186</td><td>0.4284</td><td>0.9627</td><td>1.4332</td></tr></table><h3>Critical Fractions</h3><table><tr><th>Metric</th><th>Value</th></tr><tr><td>frac_mfe_lt_005</td><td>0.5158</td></tr><tr><td>frac_mfe_gt_020</td><td>0.3792</td></tr><tr><td>frac_exit_near_worst</td><td>0.1435</td></tr></table><h2>Step 3D — EXIT_1 by OFI Quartile</h2><table><tr><th>Quartile</th><th>n</th><th>Median MAE (%)</th><th>Median PnL (%)</th></tr><tr><td>Q1</td><td></td><td></td><td></td></tr><tr><td>Q2</td><td></td><td></td><td></td></tr><tr><td>Q3</td><td></td><td></td><td></td></tr><tr><td>Q4</td><td></td><td></td><td></td></tr></table><p>MAE range across quartiles: 2.42 bps</p><h2>Step 3E — Winner Drawdown</h2><h3>MAE Percentiles (n=7081)</h3><table><tr><th>p10</th><th>p25</th><th>p50</th><th>p75</th><th>p90</th></tr><tr><td>-0.59</td><td>-0.3249</td><td>-0.022</td><td>0.0</td><td>0.0</td></tr></table><table><tr><th>Metric</th><th>Value</th></tr><tr><td>frac_mae_lt_neg020</td><td>0.3519</td></tr><tr><td>frac_mae_lt_neg040</td><td>0.2093</td></tr></table>
+</body>
+</html>

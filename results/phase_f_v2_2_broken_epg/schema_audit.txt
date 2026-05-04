@@ -1,0 +1,40 @@
+Schema Audit — Step 0
+=====================
+Date: 2026-04-01
+
+DuckDB Status: Empty (12KB, no tables). Data lives in parquet files on disk.
+Approach: Query parquet files directly via DuckDB's parquet reader.
+
+=== daily_bars (from data/daily/{TICKER}_daily.parquet) ===
+Columns:
+  volume              float64
+  vw                  float64
+  open                float64
+  close               float64    <-- use this for prev_close
+  high                float64
+  low                 float64
+  timestamp             int64
+  n                     int64
+  date         datetime64[us]    <-- use this for date filtering
+
+Sample (ACET_daily.parquet):
+     volume      vw  open  close  high   low      timestamp     n       date
+0  787694.0  1.1267  1.14  1.120  1.19  1.10  1733115600000  5442 2024-12-02
+1  760460.0  1.0880  1.10  1.100  1.13  1.05  1733202000000  5494 2024-12-03
+
+=== filtered_trades (from data/filtered/{TICKER}_{DATE}_{MOM}/trades.parquet) ===
+Columns:
+  conditions                object
+  exchange                   int64
+  id                           str
+  participant_timestamp      int64
+  price                    float64
+  sequence_number            int64
+  sip_timestamp              int64    <-- nanosecond timestamp
+  size                     float64
+  tape                       int64
+  trf_id                   float64
+  trf_timestamp            float64
+
+Total daily parquet files: 1,848
+Total filtered event directories: 23,261

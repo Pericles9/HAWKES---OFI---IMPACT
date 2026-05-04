@@ -1,0 +1,41 @@
+{
+  "calibration_date": "2026-03-21",
+  "gate3": {
+    "k_tier": {
+      "tight": 0.25,
+      "medium": 0.25,
+      "wide": 0.25
+    },
+    "v_min": 0.0
+  },
+  "perm_frac": {
+    "tight": {
+      "slope": 1.0000013947663102,
+      "r2": 0.9999979917061053,
+      "n_events": 1191,
+      "pass_rate": 0.7703269069572506,
+      "same_dir_rate": 0.7279651795429815,
+      "amplification_rate": 0.5059847660500544
+    },
+    "medium": {
+      "slope": 0.9999990238768943,
+      "r2": 0.9999889877011914,
+      "n_events": 1904,
+      "pass_rate": 0.6151436031331593,
+      "same_dir_rate": 0.7640067911714771,
+      "amplification_rate": 0.4796264855687606
+    },
+    "wide": {
+      "slope": 0.9999978506608188,
+      "r2": 0.9999969086171873,
+      "n_events": 764,
+      "pass_rate": 0.398505603985056,
+      "same_dir_rate": 0.8359621451104101,
+      "amplification_rate": 0.3785488958990536
+    }
+  },
+  "n_events_total": 3911,
+  "n_events_success": 3911,
+  "exit2_threshold": 1.0,
+  "notes": "Gate 3 reformulated: burst magnitude + activity qualifier (Phase C iter 2)"
+}

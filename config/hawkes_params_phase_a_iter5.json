@@ -1,0 +1,22 @@
+{
+  "K": 1,
+  "beta": 1354.228561064193,
+  "mu_buy": 0.12589629427872012,
+  "mu_sell": 0.11961894005213414,
+  "alpha_buy_self": 613.7065843316344,
+  "alpha_buy_cross": 42.48263707126351,
+  "alpha_sell_self": 715.5442936080813,
+  "alpha_sell_cross": 40.01181788396079,
+  "rho": 0.9999,
+  "refit_interval_events": 50,
+  "window_size": 10000,
+  "cold_start_size": 1000,
+  "beta_bounds": [
+    1.0,
+    2000.0
+  ],
+  "n_training_events": 2162,
+  "median_n_base": 0.5551180368577724,
+  "phase": "A",
+  "iteration": 4
+}

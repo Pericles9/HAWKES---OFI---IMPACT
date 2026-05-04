@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest tests/test_hawkes_ll.py -v --tb=short)",
+      "Bash(python -c \"import scipy; print\\(scipy.__version__\\)\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0,''src''\\); import scipy\")",
+      "Bash(python -c \"import numba; import numpy; print\\(''numba:'', numba.__version__, ''numpy:'', numpy.__version__\\)\")",
+      "Bash(where python:*)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(\"C:\\\\Users\\\\cleem\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe\" -c \"import numba, numpy, scipy; print\\(''numba:'', numba.__version__, ''numpy:'', numpy.__version__, ''scipy:'', scipy.__version__\\)\")",
+      "Bash(\"C:\\\\Users\\\\cleem\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe\" -m pytest tests/test_hawkes_ll.py -v --tb=short)",
+      "Bash(\"C:\\\\Users\\\\cleem\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe\" tests/test_hawkes_ll.py)",
+      "Bash(find 'd:/Trading Research/hawkes-ofi-impact/core/hawkes/__pycache__' -name *.nbi -o -name *.nbc)",
+      "Bash(pip install:*)",
+      "Bash(C:UserscleemAppDataLocalProgramsPythonPython311python.exe --version)",
+      "Bash(pip3 install:*)",
+      "Bash(python -c \"import scipy; print\\(scipy.__file__\\)\")",
+      "Bash(\"C:\\\\Users\\\\cleem\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe\" -m pytest tests/test_hawkes_ll.py -v --tb=long)",
+      "Bash(wmic cpu:*)",
+      "Bash(C:/Users/cleem/AppData/Local/Programs/Python/Python311/python.exe -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f''''Train: {len\\(d[\"\"train\"\"]\\)}, Val: {len\\(d[\"\"validation\"\"]\\)}, Test: {len\\(d[\"\"test\"\"]\\)}''''\\)\")",
+      "Bash(\"C:/Users/cleem/AppData/Local/Programs/Python/Python311/python.exe\" -m pytest tests/test_hawkes_ll.py::TestAnalyticalLL -v --tb=long)",
+      "Bash(\"C:/Users/cleem/AppData/Local/Programs/Python/Python311/python.exe\" -m pytest tests/test_hawkes_ll.py -v --tb=short)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:pypi.org)",
+      "Bash(pip list:*)",
+      "Bash(python -c \"import Cython; print\\(Cython.__version__\\)\")",
+      "Bash(pip show:*)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\); print\\(sys.version\\)\")",
+      "Bash(\"C:/Users/cleem/AppData/Local/Programs/Python/Python311/python.exe\" -m calibration.phase_a_hawkes --max-events 3 --skip-rho-sweep --workers 3)",
+      "Bash(tasklist)",
+      "Bash(\"C:\\\\Users\\\\cleem\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe\" -c \":*)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  }
+}

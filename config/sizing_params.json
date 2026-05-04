@@ -1,0 +1,6 @@
+{
+  "account_equity": 10000,
+  "max_pos_cap": 3000,
+  "half_kelly": 0.079,
+  "quarter_kelly": 0.040
+}

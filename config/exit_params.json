@@ -1,0 +1,9 @@
+{
+  "exit2_floor_sec": 5.0,
+  "max_hold_sec": 90.0,
+  "note": "exit2_floor_sec: minimum hold time before EXIT_2 (E-decay exit) can fire",
+  "exit5_enabled": true,
+  "exit5_min_hold_sec": 2.0,
+  "exit5_max_hold_sec": 5.0,
+  "exit5_ofi_threshold": 0.3
+}

@@ -1,0 +1,13 @@
+{
+  "calibration_date": "2026-03-21",
+  "method": "burst_exhaustion_25th_percentile",
+  "n_burst_events_used": 469,
+  "exhaustion_threshold_e": 1.0,
+  "exhaustion_distribution_percentiles": {
+    "5th": 1.0,
+    "25th": 1.0,
+    "50th": 1.0,
+    "75th": 1.0,
+    "95th": 1.000000000177477
+  }
+}

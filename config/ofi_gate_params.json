@@ -1,0 +1,52 @@
+{
+  "ofi_norm_threshold": 0.0,
+  "calibrated_on": "train_epg_pass",
+  "calibration_date": "2026-03-27",
+  "n_gate_fires": 185978277,
+  "n_events_with_fires": 3143,
+  "pass_rate_at_threshold": 0.5306,
+  "fraction_positive": 0.5306,
+  "distribution": {
+    "n_gate_fires": 185978277,
+    "n_events_with_fires": 3143,
+    "mean": 1721.1262,
+    "median": 190.5139,
+    "std": 118821.6861,
+    "p25": -3716.1983,
+    "p75": 5436.6415,
+    "p90": 20017.6669,
+    "p95": 36792.5166,
+    "fraction_positive": 0.5306,
+    "fraction_gt_0.5": 0.5305,
+    "fraction_gt_1.0": 0.5303,
+    "min": -24499079.0774,
+    "max": 17948432.5674
+  },
+  "sweep": [
+    {
+      "threshold": 0.0,
+      "pass_rate": 0.5306,
+      "n_pass": 98679914
+    },
+    {
+      "threshold": 0.25,
+      "pass_rate": 0.5305,
+      "n_pass": 98669031
+    },
+    {
+      "threshold": 0.5,
+      "pass_rate": 0.5305,
+      "n_pass": 98656866
+    },
+    {
+      "threshold": 0.75,
+      "pass_rate": 0.5304,
+      "n_pass": 98645304
+    },
+    {
+      "threshold": 1.0,
+      "pass_rate": 0.5303,
+      "n_pass": 98633089
+    }
+  ]
+}

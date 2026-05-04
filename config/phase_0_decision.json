@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-03-07T22:50:08.957688+00:00",
+  "total_events": 6395,
+  "errors": 0,
+  "psi_failures": 2295,
+  "gate1_passes": 3604,
+  "gate1_rate": 56.4,
+  "gate2_passes": 6267,
+  "gate2_rate": 98.0,
+  "gate3_passes": 4934,
+  "gate3_rate": 77.2,
+  "gates_1_2": 3602,
+  "triple_and": 3116,
+  "triple_and_rate": 48.7,
+  "gate_architecture_decision": "AND_GATE",
+  "decision_text": "AND gate \u2014 3116 triple-AND events (>=150 threshold met)",
+  "parameters": {
+    "gate2_intensity_multiple": 5.0,
+    "gate3_ofi_threshold": 0.3
+  },
+  "hpc": {
+    "workers": 10,
+    "elapsed_sec": 136.2,
+    "events_per_sec": 47.0
+  }
+}

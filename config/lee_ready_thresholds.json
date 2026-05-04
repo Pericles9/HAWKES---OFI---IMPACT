@@ -1,0 +1,17 @@
+{
+  "pre_market": {
+    "step1_ambiguity_thresh": 0.1,
+    "step2_margin": 0.5,
+    "veto_rate_pct": 50
+  },
+  "regular_hours": {
+    "step1_ambiguity_thresh": 0.1,
+    "step2_margin": 0.5,
+    "veto_rate_pct": 50
+  },
+  "post_market": {
+    "step1_ambiguity_thresh": 0.1,
+    "step2_margin": 0.5,
+    "veto_rate_pct": 50
+  }
+}

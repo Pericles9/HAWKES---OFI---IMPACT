@@ -1,0 +1,7 @@
+{
+  "calibration_date": "2026-03-20",
+  "method": "burst_exhaustion_25th_percentile",
+  "n_burst_events_used": 1,
+  "exhaustion_threshold_e": 1.0,
+  "exhaustion_distribution_percentiles": {}
+}

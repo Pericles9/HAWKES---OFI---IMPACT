@@ -1,0 +1,9 @@
+{
+  "sell_ratio_threshold": 0.525,
+  "selection_criteria": "revised",
+  "original_criterion_dropped": "exit1_drop_3pp",
+  "reason": "EXIT_1 distribution uniform across sell_ratio values -- filter improves overall quality but cannot target stop-hit population by design",
+  "pf_improvement_pct": 10.0,
+  "retention_pct": 70.6,
+  "calibration_date": "2026-04-07"
+}

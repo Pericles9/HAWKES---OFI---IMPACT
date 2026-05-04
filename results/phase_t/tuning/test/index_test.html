@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TEST 2024-01-01 — EXIT_D parameter sweep</title>
+<style>
+  body { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+         margin: 24px; color: #222; }
+  h1 { font-size: 18px; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 13px; margin-bottom: 16px; }
+  table { border-collapse: collapse; }
+  th, td { padding: 6px 12px; border-bottom: 1px solid #ddd;
+            text-align: right; white-space: nowrap; }
+  th { cursor: pointer; user-select: none; background: #f4f4f4;
+        position: sticky; top: 0; }
+  th:hover { background: #e8e8e8; }
+  th .arrow { color: #888; font-size: 11px; margin-left: 4px; }
+  td.left, th.left { text-align: left; }
+  td.delta-pos { color: #0a8; font-weight: 600; }
+  td.delta-neg { color: #c33; font-weight: 600; }
+  a { color: #0066cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { color: #555; font-size: 12px; margin-top: 18px; max-width: 720px; }
+</style>
+</head>
+<body>
+<h1>TEST 2024-01-01 — EXIT_D parameter sweep</h1>
+<div class="meta">3 parameter combinations &middot; click any column to re-sort</div>
+
+<table id="sweep">
+  <thead>
+    <tr>
+      <th data-col="theta" data-numeric="1">theta<span class="arrow"></span></th>
+      <th data-col="tau" data-numeric="1">tau_min_sec<span class="arrow"></span></th>
+      <th data-col="fired" data-numeric="1">n_exit_d_fired<span class="arrow"></span></th>
+      <th data-col="ntrades" data-numeric="1">n_trades<span class="arrow"></span></th>
+      <th data-col="delta" data-numeric="1">sum_delta_pnl_pct<span class="arrow"></span></th>
+      <th data-col="improved" data-numeric="1">n_improved<span class="arrow"></span></th>
+      <th data-col="worsened" data-numeric="1">n_worsened<span class="arrow"></span></th>
+      <th data-col="link" class="left">Open</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-value="0.7500">0.75</td><td data-value="4.0000">4.0</td><td data-value="5">5</td><td data-value="17">17</td><td data-value="5.500000" class="delta-pos">+5.500%</td><td data-value="4">4</td><td data-value="1">1</td><td class="left" data-value=""><a href="chart_theta0.75_taumin4.0.html">chart_theta0.75_taumin4.0.html</a></td></tr>
+    <tr><td data-value="0.6500">0.65</td><td data-value="2.0000">2.0</td><td data-value="10">10</td><td data-value="17">17</td><td data-value="-4.500000" class="delta-neg">-4.500%</td><td data-value="3">3</td><td data-value="7">7</td><td class="left" data-value=""><a href="chart_theta0.65_taumin2.0.html">chart_theta0.65_taumin2.0.html</a></td></tr>
+    <tr><td data-value="0.8500">0.85</td><td data-value="8.0000">8.0</td><td data-value="2">2</td><td data-value="17">17</td><td data-value="1.500000" class="delta-pos">+1.500%</td><td data-value="2">2</td><td data-value="0">0</td><td class="left" data-value=""><a href="chart_theta0.85_taumin8.0.html">chart_theta0.85_taumin8.0.html</a></td></tr>
+  </tbody>
+</table>
+
+<p class="note">
+  &Delta;-pnl is the sum of <code>(exit_d_pnl_pct &minus; original_pnl_pct)</code> across
+  all trades in the event. Trades where EXIT_D didn't fire contribute 0 to the delta
+  (the original exit stands).
+</p>
+
+<script>
+(function() {
+  var table = document.getElementById('sweep');
+  var tbody = table.querySelector('tbody');
+  var headers = table.querySelectorAll('th');
+  var sortState = {};
+
+  function sortBy(colIdx, numeric, asc) {
+    var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+    rows.sort(function(a, b) {
+      var av = a.children[colIdx].getAttribute('data-value');
+      var bv = b.children[colIdx].getAttribute('data-value');
+      if (numeric) { av = parseFloat(av); bv = parseFloat(bv); }
+      if (av < bv) return asc ? -1 : 1;
+      if (av > bv) return asc ? 1 : -1;
+      return 0;
+    });
+    rows.forEach(function(r) { tbody.appendChild(r); });
+  }
+
+  headers.forEach(function(th, idx) {
+    var col = th.getAttribute('data-col');
+    if (!col) return;
+    th.addEventListener('click', function() {
+      var numeric = th.getAttribute('data-numeric') === '1';
+      var asc = sortState[col] === 'asc' ? false : true;
+      sortState = {}; sortState[col] = asc ? 'asc' : 'desc';
+      headers.forEach(function(h) {
+        var arrow = h.querySelector('.arrow');
+        if (arrow) arrow.textContent = '';
+      });
+      var arrow = th.querySelector('.arrow');
+      if (arrow) arrow.textContent = asc ? '▲' : '▼';
+      sortBy(idx, numeric, asc);
+    });
+  });
+
+  // Default: sort by sum_delta_pnl_pct descending
+  var deltaTh = table.querySelector('th[data-col="delta"]');
+  if (deltaTh) deltaTh.click();
+})();
+</script>
+</body>
+</html>

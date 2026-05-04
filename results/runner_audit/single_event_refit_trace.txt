@@ -1,0 +1,46 @@
+2026-03-31 21:29:06,762 | phase_e_backtest | pid=1224 | Logging to D:\Trading Research\hawkes-ofi-impact\logs\phase_e_backtest_20260331_212906.log
+Event: ACET 2024-01-09, n_trades=45806
+
+Init params: alpha_buy_self=0.004619, alpha_sell_self=0.009890
+Init n_base = 0.145095
+
+Replay complete in 18.5s
+
+n_base statistics:
+  Unique values: 898
+  Range: [0.155884, 1.736365]
+  Mean: 1.408195
+  Std: 0.240320
+
+  Refit transitions: 897
+  Expected refits: ~896
+
+[REFIT] transitions (first 15):
+  trade_idx=  1000  n_base: 1.368040 -> 1.499410
+  trade_idx=  1050  n_base: 1.499410 -> 1.470639
+  trade_idx=  1100  n_base: 1.470639 -> 1.701471
+  trade_idx=  1150  n_base: 1.701471 -> 1.630833
+  trade_idx=  1200  n_base: 1.630833 -> 1.424694
+  trade_idx=  1250  n_base: 1.424694 -> 1.514744
+  trade_idx=  1300  n_base: 1.514744 -> 1.702837
+  trade_idx=  1350  n_base: 1.702837 -> 1.690202
+  trade_idx=  1400  n_base: 1.690202 -> 1.533437
+  trade_idx=  1450  n_base: 1.533437 -> 1.706538
+  trade_idx=  1500  n_base: 1.706538 -> 1.720246
+  trade_idx=  1550  n_base: 1.720246 -> 1.720246
+  trade_idx=  1600  n_base: 1.720246 -> 1.004231
+  trade_idx=  1650  n_base: 1.004231 -> 0.956084
+  trade_idx=  1700  n_base: 0.956084 -> 0.898583
+
+n_base at sample points:
+  trade[     0]: n_base=1.368040, E=1.0000, lam_total=0.2000
+  trade[   500]: n_base=1.368040, E=14.6068, lam_total=2.9214
+  trade[  1000]: n_base=1.499410, E=2.3107, lam_total=0.5480
+  trade[  1500]: n_base=1.720246, E=4.9715, lam_total=9.8122
+  trade[  2000]: n_base=1.199481, E=2.6927, lam_total=1.7109
+  trade[  5000]: n_base=1.531333, E=4.3213, lam_total=1.3363
+  trade[ 10000]: n_base=1.562593, E=2.1628, lam_total=1.7350
+  trade[ 20000]: n_base=1.124976, E=4.6476, lam_total=1.2331
+  trade[ 40000]: n_base=1.309519, E=2.9974, lam_total=0.7152
+
+PASS: PASS: n_base varies across trades (898 unique values)

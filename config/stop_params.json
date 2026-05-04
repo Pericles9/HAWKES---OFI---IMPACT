@@ -1,0 +1,8 @@
+{
+  "stop_type": "spread_scaled_pct",
+  "gamma": 1.5,
+  "min_stop_pct": 0.003,
+  "calibration_split": "train",
+  "calibration_date": "2026-04-06",
+  "training_sample_n": 500
+}

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific ignores
+checkpoints/
+logs/
+scratch/
+data/
+
+# Optionally ignore large results data (keeping charts)
+results/**/*.json
+results/**/*.csv
+results/**/*.parquet
+results/**/*.npy
+results/**/*.pkl
+**/*.pkl
+
+# Exclude massive individual chart HTML files (Plotly embeds can be 100MB+ each)
+results/**/event_charts/*.html
+
+
+# Numba cache
+__numbacache__/
