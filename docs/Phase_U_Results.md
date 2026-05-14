@@ -281,3 +281,10 @@ These results require owner review before any production changes. Current outsta
 - [[Scanner-Hawkes-OFI Impact]] — Phase U spec, EXIT_D + LULD integration
 - [[Phase_S_Results]] — Baseline: PF=1.2709, 345 trades, 100% epg_window_close exits
 - [[Phase_T_Results]] — Phase T: LuldProximityExit module + EXIT_D CLI sweep (ANGH single-event)
+
+## Branch
+
+Phase U was the immediate predecessor of the simplified [[Scanner-EPG-Momentum]] strategy
+(`scanner-epg-momentum/`). The T10 best combo (theta=0.65, tau=4s, PF=1.3848) from this
+phase became the default EXIT_D config in scanner-epg-momentum. The open questions from
+Phase U integration gate are now tracked as independent research questions in that project.

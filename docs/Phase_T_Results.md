@@ -187,4 +187,12 @@ These remain blocked pending approval of Phase T.
 
 - [[Scanner-Hawkes-OFI Impact]] — strategy spec, Phase T section
 - [[Phase_S_Results]] — Phase S per_trade.parquet is the source of trades used in EXIT_D simulation
+- [[Phase_U_Results]] — Phase U integrated LuldProximityExit and EXIT_D into the runner
 - [[Phase J4 Results]] — full-stack baseline for comparison once integration is complete
+
+## Branch
+
+The `LuldProximityExit` module and EXIT_D simulation infrastructure built in Phase T were
+carried directly into the simplified [[Scanner-EPG-Momentum]] strategy (`scanner-epg-momentum/`).
+`core/exits/luld_proximity.py` and `tools/exit_d_tuning/` in that project are derived from
+Phase T deliverables.

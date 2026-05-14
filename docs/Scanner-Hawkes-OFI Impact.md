@@ -1035,6 +1035,21 @@ See [[Phase_U_Results]] for full analysis.
 
 ---
 
+### Branch — Scanner × EPG × LULD Momentum (2026-05-04)
+
+After Phase U, the EPG + exit stack (EXIT_D, LULD, EPG window close) was extracted into a
+standalone simplified strategy: **[[Scanner-EPG-Momentum]]** in `scanner-epg-momentum/`.
+
+What was removed: OFI normalization, Gate 3 (burst magnitude), dynamic stop, regime stack,
+OFI directional gate. What was kept: Setup Filter, EPG (k=5, τ=300s, p=0.65), Hawkes engine
+(K=1, β=0.1, online refit), EXIT_D (θ=0.65, τ_min=4s from T10 best combo), LULD proximity.
+
+This branch is under independent calibration. Phase A of scanner-epg-momentum established the
+EPG + LULD baseline: PF=1.0387, 385 trades, LULD exits highly destructive (34 fires, PF=0.14,
+mean −5.4%). See [[scanner-epg-momentum/results/phase_a/Phase A Results|Scanner-EPG Phase A Results]].
+
+---
+
 ## Related Notes
 
 ### Key Documents
@@ -1068,3 +1083,7 @@ See [[Phase_U_Results]] for full analysis.
 - [[Phase_S_Results]] — Screening-only baseline: PF=1.2709, 345 trades, 100% epg_window_close exits
 - [[Phase_T_Results]] — LuldProximityExit module + EXIT_D CLI sweep (ANGH single-event, top combo theta=0.75 tau=8s)
 - [[Phase_U_Results]] — EXIT_D + LULD integration: PF=1.0962, 385 trades, EXIT_D PF=1.79, LULD destructive
+
+### Derived Projects
+
+- [[Scanner-EPG-Momentum]] — Simplified branch after Phase U: removes OFI/regime stack, retains EPG + EXIT_D + LULD. Independent calibration campaign in `scanner-epg-momentum/`.

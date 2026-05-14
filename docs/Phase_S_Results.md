@@ -214,3 +214,11 @@ Run wall time: 744.7 seconds (10 workers).
 - [[Scanner-Hawkes-OFI Impact]] — strategy spec
 - [[Phase E v6 Test Run Results]] — full-stack comparison reference
 - [[Phase J4 Results]] — full-stack PF=1.7291 on full val
+- [[Phase_T_Results]] — EXIT_D CLI sweep built on Phase S per_trade.parquet
+- [[Phase_U_Results]] — EXIT_D + LULD integration, same 100-event sample
+
+## Branch
+
+Phase S results (EPG + gap gate, no EXIT_D/LULD) were the direct starting point for the
+simplified [[Scanner-EPG-Momentum]] strategy (`scanner-epg-momentum/`). Phase S baseline
+PF=1.2709 is the reference for all scanner-epg-momentum phase comparisons.
